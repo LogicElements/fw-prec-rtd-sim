@@ -49,9 +49,9 @@ agent from the repository root (needs Node.js 22.20 or newer):
 
     DISABLE_TELEMETRY=1 npx skills add git@gitlab.jablotron.cloud:ai/jablotron-skills.git#v0.2.0 --skill '*' -a claude-code codex cursor -y
 
-The DHW-21x team skills (jac-lib-dhw-21x-skills) are pinned there too (v0.3.0); install them the same way:
+The DHW-21x team skills (jac-lib-dhw-21x-skills) are pinned there too (v0.5.0); install them the same way:
 
-    DISABLE_TELEMETRY=1 npx skills add git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git#v0.4.1 --skill '*' -a claude-code codex cursor -y
+    DISABLE_TELEMETRY=1 npx skills add git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git#v0.5.0 --skill '*' -a claude-code codex cursor -y
 
 The install writes `.agents/skills/` and `.claude/skills/` (git-ignored). Do not install with `-g`: a global
 copy overrides the project pin in Claude Code. Open a new agent session in the repository; its skill list shows

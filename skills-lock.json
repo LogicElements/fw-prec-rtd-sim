@@ -19,36 +19,45 @@
       "sourceUrl": "git@gitlab.jablotron.cloud:ai/jablotron-skills.git"
     },
     "dhw-21x-project": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
-      "computedHash": "6fe4f40fecaa83f9524b38a636f8b6ea5250d1ebccadd48393669b14ea457c6c",
-      "ref": "v0.4.1",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
+      "computedHash": "f7f5c89fbe5fb0349059985271df10bdc8908d1fdf00574b9e29af964efc9e4b",
+      "ref": "v0.5.0",
       "skillPath": "skills/dhw-21x-project/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
     "dhw-dev-loop": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
-      "computedHash": "a97a398463df8943c64676f0b8708e8e27f9aa0cd7de8a22a713604cadc8e4c5",
-      "ref": "v0.4.1",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
+      "computedHash": "50e1f4c9cd00b7aca21df5cd3fe0c8b863ca6b5c5ac4f8abf13e73bb290b49a9",
+      "ref": "v0.5.0",
       "skillPath": "skills/dhw-dev-loop/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
     "dhw-fw-release": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "724886cc15799c5312bf0a69f817ff7cb233c2367c514b69ac3bcaf37284ae0a",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/dhw-fw-release/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
+    "dhw-generated-fw": {
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
+      "computedHash": "e91f30f887e8eb11098fcfa540f5f268b50204afd03f7f21927f3c68fc685363",
+      "ref": "v0.5.0",
+      "skillPath": "skills/dhw-generated-fw/SKILL.md",
+      "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
+    },
     "dhw-repo-setup": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "7e3a8e9c1f6d26f833f9f707c4a012f716b8d746392cb91b34ad59e6263bfd48",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/dhw-repo-setup/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
@@ -73,9 +82,9 @@
       "sourceUrl": "git@gitlab.jablotron.cloud:ai/jablotron-skills.git"
     },
     "fw-build-flash": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "0ee892b6fdb98e19df8dbf87f5031f0186586b97eab7935aeecaf33ed07ccf18",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/fw-build-flash/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
@@ -172,18 +181,18 @@
       "sourceUrl": "git@gitlab.jablotron.cloud:ai/jablotron-skills.git"
     },
     "jira-update": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "2f0f7bd5c8a727c4e5fdfef3da03381a20ebee22d27862061d175969825a5620",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/jira-update/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
     "knowledge-layout-dhw-team": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "cabd60fcefed83108f8b38c6f766185773e4eea4a781fd23b1bc6fad8c6c638b",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/knowledge-layout-dhw-team/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
@@ -208,36 +217,36 @@
       "sourceUrl": "git@gitlab.jablotron.cloud:ai/jablotron-skills.git"
     },
     "sprint-planning": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "af17e76a6b0f2344d4b7f76688250b2e7cb384f5ffa8f26a326a93693a307626",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/sprint-planning/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
     "stand-connect": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "b97f9844a6de9b697b145dc7a3e62c063fea3876419c25b6212bc18da5e4ef48",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/stand-connect/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
     "stand-logs-review": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "fb09290ba4013c258c8a3415971091576917669ed0d403769b867b9405809c2e",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/stand-logs-review/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
       "sourceUrl": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git"
     },
     "stand-run-test": {
-      "commit": "ea9312274281ae6851ed14b358f13eca819be80e",
+      "commit": "9c6f2af1898f566e248bd4db7055433148f711d9",
       "computedHash": "004f24eecee5bd8ceafefad83869ade6f20312f2fdc785e106895601f9bc99a1",
-      "ref": "v0.4.1",
+      "ref": "v0.5.0",
       "skillPath": "skills/stand-run-test/SKILL.md",
       "source": "git@gitlab.jablotron.cloud:jablotron_zvyv/jac-lib-dhw-21x-skills.git",
       "sourceType": "git",
